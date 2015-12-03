@@ -2,7 +2,7 @@
 
 https://atlas.hashicorp.com/DrupalMel
 
-***Box description***
+**Box description**
 
 
 **Version Description**
