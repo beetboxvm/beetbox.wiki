@@ -29,6 +29,8 @@ Edit the config.yml appropriately, examples of changed lined below:
 `drupal_account_name: admin`   
 `drupal_account_pass: admin`   
 
+Start tha vagrant:   
+`vagrant up`   
 
 If it fails for any reason and you need to make changes just update config and run:   
 `vagrant provision`   
