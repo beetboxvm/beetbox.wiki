@@ -7,6 +7,8 @@ Host machine:
   Vagrantfile
   web/
     index.php
+  .beetbox/
+    ansible/
 ```
 
 Inside VM:
