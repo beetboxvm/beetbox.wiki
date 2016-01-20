@@ -14,12 +14,12 @@ Host machine:
 Inside VM:
 ```
 /www/
-  app
+  app        <-- maps to root dir on host machine
     web/
       index.php
   .beetbox.yml
   Vagrantfile
-/beetbox/
+/beetbox/    <-- maps to .beetbox on host machine
   ...
   ansible/
   ...
