@@ -13,14 +13,14 @@ Host machine:
 
 Inside VM:
 ```
-/beetbox/
-  ...
-  ansible/
-  ...
 /www/
   app
     web/
       index.php
   .beetbox.yml
   Vagrantfile
+/beetbox/
+  ...
+  ansible/
+  ...
 ```
