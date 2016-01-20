@@ -14,7 +14,7 @@ Host machine:
 Inside VM:
 ```
 /www/
-  app        <-- maps to root dir on host machine
+  app        <-- maps to root dir on host machine, if using beet_debug flag
     web/
       index.php
   .beetbox.yml
