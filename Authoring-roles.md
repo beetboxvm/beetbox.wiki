@@ -1,4 +1,5 @@
 Authoring a role involves the following steps:
+
 1. Creating a role in your own repository.
 2. Integrating role into beetbox configuration.
 3. Submitting a PR to main beetbox project.
@@ -47,7 +48,7 @@ yourrolename_some_var: "some value"
 Before a PR can be submitted, make sure that your role tests are passing CI build. Since your beetbox integration has not yet been committed to `master` branch of the beetbox project, you need to point your CI build to your own fork of beetbox project with committed integration code (done in step 2 above).
 
 1. Create another branch `ci-test` in your role repository and switch to it.
-2. Replace `http://bit.ly/beetbuild` with `` in `circle.yml` file.
+2. Replace `http://bit.ly/beetbuild` with `https://raw.githubusercontent.com/yournamespace/beetbox/role-yourrolename/provisioning/beetbox.sh` in `circle.yml` file.
 3. Commit changes and push to remote. 
 NOTE: This commit should not get into release version of your role. It is used only for initial role testing.
 4. Enable your role build on CircleCI and make sure that it passes.
