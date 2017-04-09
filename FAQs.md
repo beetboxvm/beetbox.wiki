@@ -1,4 +1,5 @@
-###Q: How to map a custom directory?
+### Q: How to map a custom directory?
+
 A: 
 The idea is to symlink anything inside of {{ beet_base }} into the desired location.
 
@@ -10,7 +11,7 @@ symlinks:
     force: yes
 ```
 
-###Q: How to run a custom script on startup or provision?
+### Q: How to run a custom script on startup or provision?
 A: 
 Create a custom task in `.beetbox/tasks/post/init.yml`
 
