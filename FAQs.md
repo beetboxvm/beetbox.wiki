@@ -17,7 +17,7 @@ Create a custom task in `.beetbox/tasks/post/init.yml`
 
 ```yaml
 - name: Runs init tasks.
-  command: somescrip.sh
+  command: somescript.sh
   args:
     chdir: "{{ beet_base }}"
   become: no
